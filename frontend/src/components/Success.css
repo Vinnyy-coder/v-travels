@@ -1,0 +1,26 @@
+.success-page {
+  min-height: 100vh;
+  background: #020b2d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-card {
+  background: #08133f;
+  padding: 50px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  width: 400px;
+}
+
+.success-card h1 {
+  margin-bottom: 30px;
+  color: #00ff99;
+}
+
+.success-card p {
+  margin: 15px 0;
+  font-size: 20px;
+}
